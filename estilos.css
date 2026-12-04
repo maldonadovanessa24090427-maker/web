@@ -1,0 +1,477 @@
+
+body {
+    background-color: white;
+    font-family: Arial;
+    margin: 0;
+    color: black;
+}
+
+header {
+    height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 40px;
+}
+
+nav {
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    color: blue;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: purple;
+}
+
+nav a:visited {
+    color: purple;
+}
+
+main {
+    text-align: center;
+    padding: 30px;
+}
+
+main img {
+    max-width: 90%;
+    height: auto;
+}
+
+
+
+/* COLORES ROJOS PARA ABURRIMIENTO */
+
+.aburrimiento {
+    background-color: #f8e1e1;
+    color: #3d1010;
+}
+
+.aburrimiento .encabezado-emocion {
+    background-color: #8b0000;
+    color: white;
+}
+
+.aburrimiento .encabezado-emocion h1 {
+    color: white;
+}
+
+.aburrimiento .encabezado-emocion h2 {
+    color: #ffe0e0;
+}
+
+.aburrimiento .encabezado-emocion marquee {
+    color: white;
+}
+
+.aburrimiento .contenido-emocion h2 {
+    color: #990000;
+}
+
+.aburrimiento .contenido-emocion h3 {
+    color: #b22222;
+}
+
+.aburrimiento .contenido-emocion hr {
+    background-color: #b22222;
+}
+
+.aburrimiento .contenido-emocion table {
+    background-color: #fff5f5;
+}
+
+.aburrimiento .contenido-emocion th {
+    background-color: #a00000;
+    color: white;
+}
+
+.aburrimiento .contenido-emocion td {
+    border-color: #c66b6b;
+}
+
+.aburrimiento .galeria img,
+.aburrimiento .videos iframe {
+    border-color: #990000;
+}
+
+.aburrimiento .contenido-emocion a {
+    color: #990000;
+}
+
+.aburrimiento .contenido-emocion a:hover {
+    color: #e00000;
+}
+
+
+
+/* ESTILOS PARA LA PAGINA DE CURIOSIDAD */
+
+.curiosidad {
+    background-color: #fff8dc;
+    color: #493b13;
+    font-family: Georgia, serif;
+}
+
+.curiosidad .encabezado-emocion {
+    background-color: #d6a928;
+    color: #332500;
+    padding: 45px 25px;
+    text-align: center;
+    border-bottom: 8px solid #a77b0b;
+}
+
+.curiosidad .encabezado-emocion h1 {
+    font-family: Arial, sans-serif;
+    font-size: 46px;
+    letter-spacing: 5px;
+    color: #332500;
+}
+
+.curiosidad .encabezado-emocion h2 {
+    font-size: 23px;
+    color: #493b13;
+}
+
+.curiosidad .frase-curiosidad {
+    max-width: 750px;
+    margin: 20px auto;
+    font-size: 18px;
+    font-style: italic;
+}
+
+.curiosidad .contenido-emocion {
+    max-width: 1050px;
+    margin: 30px auto;
+    padding: 35px;
+    background-color: #fffdf4;
+    border-left: 8px solid #d6a928;
+    line-height: 1.8;
+}
+
+.curiosidad .contenido-emocion h2 {
+    color: #9a7100;
+    font-family: Arial, sans-serif;
+    font-size: 27px;
+    border-bottom: 2px solid #e3c66c;
+    padding-bottom: 8px;
+}
+
+.curiosidad .contenido-emocion h3 {
+    color: #b18413;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+}
+
+.curiosidad .contenido-emocion p {
+    font-size: 17px;
+}
+
+.curiosidad .contenido-emocion hr {
+    border: none;
+    height: 3px;
+    background-color: #d6a928;
+    margin: 35px 0;
+}
+
+.curiosidad .destacado {
+    background-color: #fff0b8;
+    border: 2px solid #d6a928;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+}
+
+.curiosidad .contenido-emocion table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    background-color: #fffaf0;
+}
+
+.curiosidad .contenido-emocion th {
+    background-color: #c99a1b;
+    color: #332500;
+}
+
+.curiosidad .contenido-emocion th,
+.curiosidad .contenido-emocion td {
+    border: 1px solid #c6a64e;
+    padding: 12px;
+    text-align: left;
+}
+
+.curiosidad .contenido-emocion tr:nth-child(even) {
+    background-color: #fff1c9;
+}
+
+.curiosidad .galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.curiosidad .galeria figure {
+    width: 42%;
+    text-align: center;
+}
+
+.curiosidad .galeria img {
+    width: 100%;
+    border: 5px solid #c99a1b;
+    border-radius: 18px;
+    padding: 5px;
+    background-color: white;
+}
+
+.curiosidad .galeria figcaption {
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.curiosidad .videos {
+    text-align: center;
+}
+
+.curiosidad .videos iframe {
+    width: 80%;
+    height: 350px;
+    border: 5px solid #c99a1b;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.curiosidad .contenido-emocion a {
+    color: #8a6500;
+}
+
+.curiosidad .contenido-emocion a:hover {
+    color: #d49b00;
+}
+
+.curiosidad .volver {
+    text-align: center;
+    font-weight: bold;
+}
+
+@media screen and (max-width: 700px) {
+    .curiosidad .contenido-emocion {
+        padding: 15px;
+    }
+
+    .curiosidad .galeria figure {
+        width: 90%;
+    }
+
+    .curiosidad .videos iframe {
+        width: 100%;
+        height: 230px;
+    }
+}
+
+
+
+
+
+/* ESTILOS PARA LA PAGINA DE HOSTILIDAD */
+
+.hostilidad {
+    background-color: #e5e9ed;
+    color: #202a35;
+    font-family: Arial, sans-serif;
+}
+
+.encabezado-hostilidad {
+    background-color: #263746;
+    color: white;
+    text-align: center;
+    padding: 45px 30px;
+    border-bottom: 9px solid #607d8b;
+}
+
+.encabezado-hostilidad h1 {
+    font-size: 48px;
+    letter-spacing: 6px;
+    color: #ffffff;
+}
+
+.encabezado-hostilidad h2 {
+    max-width: 850px;
+    margin: auto;
+    font-size: 20px;
+    font-weight: normal;
+    color: #d9e2e8;
+}
+
+.encabezado-hostilidad p {
+    letter-spacing: 3px;
+    color: #b8cbd8;
+}
+
+.hostilidad .contenido-hostilidad {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 35px;
+    background-color: #f7f9fa;
+    border: 1px solid #bdcbd4;
+    box-shadow: 0 4px 12px #aab7c0;
+    line-height: 1.8;
+}
+
+.contenido-hostilidad h2 {
+    color: #263f55;
+    font-size: 28px;
+    border-left: 7px solid #607d8b;
+    padding-left: 15px;
+}
+
+.contenido-hostilidad h3 {
+    color: #456477;
+    font-size: 20px;
+}
+
+.contenido-hostilidad p {
+    font-size: 17px;
+    text-align: justify;
+}
+
+.contenido-hostilidad li {
+    margin-bottom: 12px;
+}
+
+.contenido-hostilidad hr {
+    border: none;
+    height: 3px;
+    background-color: #78909c;
+    margin: 35px 0;
+}
+
+.contenido-hostilidad table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    background-color: #ffffff;
+}
+
+.contenido-hostilidad th {
+    background-color: #344e61;
+    color: white;
+}
+
+.contenido-hostilidad th,
+.contenido-hostilidad td {
+    border: 1px solid #9aabb6;
+    padding: 13px;
+    text-align: left;
+}
+
+.contenido-hostilidad tr:nth-child(even) {
+    background-color: #e9eff3;
+}
+
+.tabla-destacada {
+    background-color: #dce5eb;
+    padding: 18px;
+    border-radius: 8px;
+}
+
+.galeria-hostilidad {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.galeria-hostilidad figure {
+    width: 42%;
+    text-align: center;
+}
+
+.galeria-hostilidad img {
+    width: 100%;
+    border: 5px solid #344e61;
+    border-radius: 5px;
+    padding: 4px;
+    background-color: white;
+}
+
+.galeria-hostilidad figcaption {
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.videos-hostilidad {
+    text-align: center;
+}
+
+.videos-hostilidad iframe {
+    width: 80%;
+    height: 350px;
+    border: 5px solid #344e61;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.hostilidad .contenido-hostilidad a {
+    color: #263f55;
+}
+
+.hostilidad .contenido-hostilidad a:hover {
+    color: #78909c;
+}
+
+.hostilidad .volver {
+    text-align: center;
+    font-weight: bold;
+}
+
+@media screen and (max-width: 700px) {
+    .hostilidad .contenido-hostilidad {
+        padding: 15px;
+    }
+
+    .galeria-hostilidad figure {
+        width: 90%;
+    }
+
+    .videos-hostilidad iframe {
+        width: 100%;
+        height: 230px;
+    }
+
+    .contenido-hostilidad table {
+        font-size: 13px;
+    }
+
+
+
+/* ENLACES NORMALES */
+
+nav a,
+.nav-compasion a,
+.regreso a {
+    background: none;
+    color: blue;
+    padding: 0;
+    margin: 10px;
+    border: none;
+    border-radius: 0;
+    text-decoration: underline;
+    font-weight: normal;
+}
+
+nav a:hover,
+.nav-compasion a:hover,
+.regreso a:hover {
+    background: none;
+    color: purple;
+}

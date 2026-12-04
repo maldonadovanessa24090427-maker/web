@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<header>
+    <h1>FORMULARIO</h1>
+    <p>Evaluación del proyecto: Las emociones, características y sensaciones</p>
+</header>
+
+<nav>
+    <a href="index.html">Página principal</a>
+    <a href="introduccion.html">Introducción</a>
+    <a href="contenido1.html">Aburrimiento</a>
+    <a href="contenido2.html">Curiosidad</a>
+    <a href="contenido3.html">Hostilidad</a>
+    <a href="contenido4.html">Compasión</a>
+    <a href="biblio.html">Bibliografía</a>
+    <a href="opinion.html">Opinión</a>
+    <a href="conclusion.html">Conclusión</a>
+</nav>
+
+<main>
+
+    <h2>Datos personales</h2>
+
+    <form action="mailto:maldonado.vanessa_24090427@cetis054.edu.mx" method="post" enctype="text/plain">
+
+        <label>Nombre completo:</label><br>
+        <input type="text" name="Nombre" required>
+        <br><br>
+
+        <label>Correo electrónico:</label><br>
+        <input type="email" name="Correo" required>
+        <br><br>
+
+        <label>Grupo:</label><br>
+        <input type="text" name="Grupo">
+        <br><br>
+
+        <hr>
+
+        <h2>Evaluación del proyecto</h2>
+
+        <p>1. ¿Qué emoción te pareció más interesante?</p>
+
+        <input type="radio" name="Emocion_interesante" value="Aburrimiento">
+        Aburrimiento<br>
+
+        <input type="radio" name="Emocion_interesante" value="Curiosidad">
+        Curiosidad<br>
+
+        <input type="radio" name="Emocion_interesante" value="Hostilidad">
+        Hostilidad<br>
+
+        <input type="radio" name="Emocion_interesante" value="Compasion">
+        Compasión<br>
+
+        <br>
+
+        <p>2. ¿Consideras importante conocer nuestras emociones?</p>
+
+        <input type="radio" name="Importancia" value="Si">
+        Sí<br>
+
+        <input type="radio" name="Importancia" value="No">
+        No<br>
+
+        <input type="radio" name="Importancia" value="Tal vez">
+        Tal vez<br>
+
+        <br>
+
+        <p>3. ¿El proyecto te ayudó a comprender mejor las emociones?</p>
+
+        <input type="radio" name="Comprension" value="Si">
+        Sí<br>
+
+        <input type="radio" name="Comprension" value="No">
+        No<br>
+
+        <input type="radio" name="Comprension" value="Un poco">
+        Un poco<br>
+
+        <br>
+
+        <p>4. ¿Qué calificación le darías al proyecto?</p>
+
+        <select name="Calificacion">
+            <option value="Excelente">Excelente</option>
+            <option value="Bueno">Bueno</option>
+            <option value="Regular">Regular</option>
+            <option value="Necesita mejorar">Necesita mejorar</option>
+        </select>
+
+        <br><br>
+
+        <p>5. ¿Qué aprendiste con este proyecto?</p>
+
+        <textarea name="Aprendizaje" rows="5" cols="40"></textarea>
+
+        <br><br>
+
+        <p>6. ¿Qué mejorarías del proyecto?</p>
+
+        <textarea name="Mejoras" rows="5" cols="40"></textarea>
+
+        <br><br>
+
+        <input type="submit" value="Enviar respuestas">
+        <input type="reset" value="Borrar respuestas">
+
+    </form>
+
+    <br><br>
+
+    <a href="index.html">Regresar a la página principal</a>
+
+</main>
+
+</body>
+</html>
